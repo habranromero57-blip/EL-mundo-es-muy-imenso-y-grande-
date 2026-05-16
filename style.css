@@ -1,0 +1,80 @@
+body{
+    background: linear-gradient(to right, #a8d4e6, #203a43, #07a7ec);
+}
+
+/* MENU */
+.navbar{
+    box-shadow: 0 4px 15px rgb(251, 243, 17);
+}
+
+.navbar-brand{
+    font-size: 28px;
+}
+
+.nav-link{
+    transition: 0.3s;
+}
+
+.nav-link:hover{
+    color: #14b1e1c4 !important;
+    transform: scale(1.1);
+}
+
+/* CARRUSEL */
+.carousel-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.carousel{
+    width: 90%;
+    max-width: 1200px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(240, 173, 173, 0.5);
+}
+
+.carousel-item img{
+    height: 800px;
+    object-fit: cover;
+}
+
+.carousel-control-prev{
+    left: 5px;
+}
+
+.carousel-control-next{
+    right: 5px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    width: 50px;
+    height: 50px;
+}
+
+.carousel-control-prev{
+    left: 15px;
+}
+
+.carousel-control-next{
+    right: 15px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    width: 45px;
+    height: 45px;
+}
+
+.navbar-brand{
+    color: #31e2ee !important;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar-brand:hover{
+    color: #e68517 !important;
+    transform: scale(1.1);
+}
